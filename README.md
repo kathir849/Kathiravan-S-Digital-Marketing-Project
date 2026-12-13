@@ -60,10 +60,6 @@ An independent 30-day digital marketing campaign proposal for Coca-Cola India, c
 - Analytics and reporting
 - Brand-safety planning
 
-## Source
-
-The original submitted project is `Kathiravan_S.pdf`, based on the Labmentix Digital Marketing Internship project brief.
-
 ## Author
 
 **Kathiravan S.**  
@@ -71,4 +67,4 @@ B.Tech Electronics and Computer Science, Vels University
 
 ## Notes
 
-The PDF is an educational case study prepared for internship assessment. Budget, audience choices, and targets are planning estimates, not historical Coca-Cola results or promises. Any real implementation requires brand, legal, and regulatory approval, authorised assets, tracking QA, and platform-policy review.
+This educational case study was prepared for the Labmentix Digital Marketing Internship assessment. Budget, audience choices, and targets are planning estimates, not historical Coca-Cola results or promises. Any real implementation requires brand, legal, and regulatory approval, authorised assets, tracking QA, and platform-policy review.
